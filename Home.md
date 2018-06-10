@@ -7,4 +7,4 @@ Welcome to the LarryGitHub wiki!
 
 Codigo 
 
-´´´
+```
